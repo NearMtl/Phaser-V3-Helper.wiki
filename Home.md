@@ -17,7 +17,7 @@ The latest version is: `1.0.0`
 
 ## Download link
 
-@TODO
+[Download](https://github.com/NearMtl/Phaser-V3-Helper/releases/latest) latest version.
 
 ## Features
 
