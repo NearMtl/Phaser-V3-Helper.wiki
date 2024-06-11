@@ -27,10 +27,10 @@ The latest version is: `1.0.0`
 - Copy / Past the generated JSON Atlas
 - Download the generated JSON Atlas 
 
+## Why this project?
+
+I have create this project for some reasons, the main i would like to create a game with the [Phaser](https://phaser.io/) librairie. But create the Atlas haven't be easy for me so i'have decide to create this app to help me. So if this app have help me, why wouldn't she help others? :)
+
 ## What's coming next?
 
 - Create the [Phaser](https://phaser.io/) preview.
-
-## How to use it?
-
-@TODO
