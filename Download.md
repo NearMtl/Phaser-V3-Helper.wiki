@@ -10,6 +10,4 @@
 
 ### Links
 
-- Mac: @TODO
-- Windows: @TODO
-- Linux: @TODO
+[Download v1.0.0](https://github.com/NearMtl/Phaser-V3-Helper/releases/tag/v1.0.0)
