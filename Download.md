@@ -1,3 +1,5 @@
-# Download
+# 1.0.0
 
-@TODO
+- Mac: @TODO
+- Windows: @TODO
+- Linux: @TODO
