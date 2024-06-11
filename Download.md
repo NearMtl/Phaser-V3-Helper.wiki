@@ -8,6 +8,6 @@
 - Copy / Past the generated JSON Atlas
 - Download the generated JSON Atlas 
 
-### Links
+### Link
 
 [Download v1.0.0](https://github.com/NearMtl/Phaser-V3-Helper/releases/tag/v1.0.0)
