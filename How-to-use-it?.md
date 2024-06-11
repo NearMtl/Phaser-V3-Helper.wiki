@@ -1,6 +1,6 @@
 # General interface
 
-@TODO interface_001
+<img width="3008" alt="interface_001" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/8c9ec20a-3997-4cbe-9073-e89e384ee2e9">
 
 ## Sections
 
@@ -42,25 +42,25 @@ First you need to import your sprint on the action bar control and configure the
 
 > I recommend to enable the lock settings!
 
-@TODO interface_002
+<img width="3008" alt="interface_002" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/b8d24729-2168-4d40-8573-9892333cfee4">
 
 To help you for the tiles visualisation i recommend to enable the grid preview.
 
-@TODO interface_003
+<img width="3008" alt="interface_003" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/a82bdfd9-ee01-452b-be9e-a02915e173b3">
 
 Now you can select you tiles you want to use for you animation by click it on it then click on the animation button to create you animation, set the animation name and click on save.
 
-@TODO interface_004
+<img width="3008" alt="interface_004" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/d30423e3-9f04-4864-bd12-ea4a843f7677">
 
 Now if you check the animations section you will see your first animation.
 
-@TODO interface_005
+<img width="3008" alt="interface_005" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/0c82d736-82bd-498f-9fc3-780372b26d33">
 
 # How to build the Atlas?
 
 When your animations are ready, you need to build your Atlas by clicking on the build button, you will see 3 options.
 
-@TODO interface_006
+<img width="3008" alt="interface_006" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/21b5555c-7659-41af-bd0e-d4c09c9e5deb">
 
 1) Build Animation: Will update your unlocked animations with your current settings.
 2) Build Atlas: Will create your Atlas with your current animations.
@@ -68,7 +68,7 @@ When your animations are ready, you need to build your Atlas by clicking on the 
 
 After you running the Build All or Build Atlas, you will see your Atlas on the Atlas section. You can now copy your JSON Atlas on your clipboard or directly download the Atlas JSON.
 
-@TODO interface_007
+<img width="3008" alt="interface_007" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/e8a77c07-d3cc-45e8-b999-4a6eb7a4c8b3">
 
 # How to update one animation?
 
@@ -79,7 +79,7 @@ If you want to update one animation you can.
 3) Select the frame you want update
 4) Update the value you want then click on save
 
-@TODO interface_008
+<img width="3008" alt="interface_008" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/d711843f-c4ca-4f20-919e-2acec99728f9">
 
 # How to update multiple animations at the same time?
 
@@ -96,7 +96,7 @@ On the Animations selection, select your animation or the animation frame you wa
 
 > If you want update your atlas, you need to the build after your delete.
 
-@TODO interface_009
+<img width="3008" alt="interface_009" src="https://github.com/NearMtl/Phaser-V3-Helper/assets/172339206/406700c5-d2fe-4628-9d2d-ecaa2fd39b59">
 
 # Application shortcuts
 
